@@ -77,7 +77,7 @@ if SOURCE == 0:
     cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 elif SOURCE == "phone":
     import sys; sys.path.append(".")
-    from phonecam import PhoneCam
+    from 실습.phonecam import PhoneCam
     cap = PhoneCam()             # 폰이 접속할 때까지 기다린다
 else:
     cap = cv2.VideoCapture(SOURCE)

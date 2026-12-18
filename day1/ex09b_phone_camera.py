@@ -2,7 +2,7 @@
 #   준비: pip install cryptography   (처음 한 번)
 #   실행하면 터미널에 주소가 나온다. 폰 브라우저로 그 주소에 들어간다.
 import sys; sys.path.append(".")
-from phonecam import PhoneCam
+from 실습.phonecam import PhoneCam
 import cv2
 
 cap = PhoneCam()             # cv2.VideoCapture(0, cv2.CAP_DSHOW) 자리에

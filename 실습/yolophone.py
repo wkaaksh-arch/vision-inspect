@@ -2,7 +2,7 @@ from collections import deque
 
 import cv2
 from ultralytics import YOLO
-from phonecam import PhoneCam
+from 실습.phonecam import PhoneCam
 import datetime, http.server, ipaddress, os, socket, ssl, tempfile, threading, time
 import numpy as np
 

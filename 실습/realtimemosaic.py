@@ -4,7 +4,7 @@ from urllib.request import urlretrieve
 import cv2
 import mediapipe as mp
 from mediapipe.tasks.python import BaseOptions, vision
-from phonecam import PhoneCam
+from 실습.phonecam import PhoneCam
 
 SOURCE = 0        # 웹캠
 BLOCK = 12        # 모자이크 칸 수 (작을수록 굵다)

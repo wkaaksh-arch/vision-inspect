@@ -1,6 +1,6 @@
 import cv2
 from ultralytics import YOLO
-from phonecam import PhoneCam
+from 실습.phonecam import PhoneCam
 import os
 import numpy as np
 import matplotlib.pyplot as plt

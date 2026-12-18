@@ -4,7 +4,7 @@
 #   준비: pip install requests,  알림 서버를 먼저 켜 둔다
 import cv2, os, time
 import requests
-from phonecam import PhoneCam  # 🟢 추가
+from 실습.phonecam import PhoneCam  # 🟢 추가
 
 #SOURCE = 0 #"video/cctv.avi"
 SERVER = 'http://127.0.0.1:5000/alert'

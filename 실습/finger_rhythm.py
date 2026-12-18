@@ -248,7 +248,7 @@ def main():
         if args.webcam:
             cam = cv2.VideoCapture(0, cv2.CAP_DSHOW)
         else:
-            from phonecam import PhoneCam
+            from 실습.phonecam import PhoneCam
             cam = PhoneCam()
         try:
             play(cam, tracker)

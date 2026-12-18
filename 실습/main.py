@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 import matplotlib.pyplot as plt
-from phonecam import PhoneCam
+from 실습.phonecam import PhoneCam
 import os
 from datetime import datetime # ⭐ 추가
 

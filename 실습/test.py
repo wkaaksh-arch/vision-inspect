@@ -3,7 +3,7 @@
 #   기대 결과: 구역(상자)에 사람이 들어오면 상자가 빨개지고 out/visitor_번호.png 가 쌓인다. 그런데 너무 많이 쌓인다 → 연습 8
 #   내 카메라로: SOURCE = 0 으로 바꾸고, 화면에서 비켜난 뒤 b 를 눌러 빈 장면을 다시 기억시킨다
 import cv2, os
-from phonecam import PhoneCam  # 🟢 추가
+from 실습.phonecam import PhoneCam  # 🟢 추가
 
 #SOURCE = 0 #"video/cctv.avi"
 SERVER = 'http://127.0.0.1:5000/alert'

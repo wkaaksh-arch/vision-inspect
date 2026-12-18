@@ -18,7 +18,7 @@ detector = vision.PoseLandmarker.create_from_options(options)
 USE_PHONE = True
 if USE_PHONE:
     import sys; sys.path.append(".")
-    from phonecam import PhoneCam
+    from 실습.phonecam import PhoneCam
     cap = PhoneCam()
 else:
     cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
