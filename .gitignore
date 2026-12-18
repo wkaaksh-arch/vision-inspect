@@ -1,0 +1,20 @@
+﻿# Local environment and private settings
+.cv-backup/
+.venv/
+.vscode/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+# Local datasets, generated results and model weights
+/img/
+/video/
+/models/
+/out/
+/암기/
+*.task
+*.tflite
+*.pt
+*.onnx
+*.avi
+*.mp4
